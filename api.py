@@ -6,7 +6,7 @@ def convertir(montant, source="EUR", cible="USD"):
     params = {"amount": montant, "from": source, "to": cible}
 
     try:
-        reponse = requests.get(url, params=params, timeout=08)
+        reponse = requests.get(url, params=params, timeout=8)
     except requests.exceptions.RequestException:
         print("Pas de connexion.")
         return None
