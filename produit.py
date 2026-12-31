@@ -93,5 +93,5 @@ def main():
             print("Choix invalide.")
 
 
-if name == "main":
+if __name__ == "__main__":
     main()
